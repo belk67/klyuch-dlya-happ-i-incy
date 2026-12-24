@@ -117,6 +117,8 @@ sha256sum Happ.linux.x64.deb                       # Linux
 
 Совпали все знаки — у вас тот же файл, что у разработчика. Не совпали — удалите его и скачайте заново.
 
+Файл с запасной ссылки сверяйте с выпуском той же версии, а не с последним: у каждой версии своя сумма. Для компьютера сейчас это [выпуском 4.8.11](https://github.com/Happ-proxy/happ-desktop/releases/tag/4.8.11), для Android — [4.11.2](https://github.com/Happ-proxy/happ-android/releases/tag/4.11.2).
+
 ## Windows: Happ
 
 1. Установите `setup-Happ.x64.exe`.

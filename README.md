@@ -1,6 +1,6 @@
 # Ключ для Happ и INCY: где взять и как подключить
 
-В Happ и INCY нет своих серверов: они появятся в списке, когда вы добавите ключ — ссылку подписки или отдельный ключ VLESS. Здесь по шагам показано, где взять ключ, как добавить его на телефоне, компьютере и телевизоре, какой файл скачать с GitHub и что делать с ошибками. Проверено 25 декабря 2026 года.
+В Happ и INCY нет своих серверов: они появятся в списке, когда вы добавите ключ — ссылку подписки или отдельный ключ VLESS. Здесь по шагам показано, где взять ключ, как добавить его на телефоне, компьютере и телевизоре, какой файл скачать с GitHub и что делать с ошибками. Проверено 30 декабря 2026 года.
 
 **Ключ на 5 дней бесплатно.** NexelVPN даёт 100 ГБ на одно устройство, карта не нужна:
 
@@ -63,7 +63,7 @@
 | iPhone | Happ или INCY, если уже стоит | В Happ «+» вверху справа, в INCY «Вставить». [Подробнее](#iphone-и-ipad) |
 | Телевизор | Happ или INCY | Ключ отправляют с телефона. [Подробнее](#телевизор) |
 
-Потом нажмите на название страны в списке новой подписки (с ключом NexelVPN начните с Франции), а затем на большую круглую кнопку. Телефон спросит разрешение на VPN — согласитесь.
+Потом нажмите на название страны в списке новой подписки (с ключом NexelVPN начните с Нидерландов), а затем на большую круглую кнопку. Телефон спросит разрешение на VPN — согласитесь.
 
 Уже была другая подписка? В Happ новая стоит ниже старой, пролистайте до неё. В INCY на телефоне откройте внизу вкладку «Серверы».
 
@@ -74,7 +74,7 @@
 | Устройство | Приложение | Файл | Размер |
 |---|---|---|---|
 | Windows 10 и 11 | Happ 4.8.17 | [setup-Happ.x64.exe](https://github.com/Happ-proxy/happ-desktop/releases/latest/download/setup-Happ.x64.exe) | 121 МБ |
-| Windows 10 и 11 | INCY 3.9.12 | [incy-windows-setup.exe](https://github.com/INCY-DEV/incy-platforms/releases/latest/download/incy-windows-setup.exe) | 125 МБ |
+| Windows 10 и 11 | INCY 3.9.13 | [incy-windows-setup.exe](https://github.com/INCY-DEV/incy-platforms/releases/latest/download/incy-windows-setup.exe) | 128 МБ |
 | Windows 10 и 11 | v2RayTun 3.10.15 | [v2RayTun_Setup.exe](https://storage.v2raytun.com/v2RayTun_Setup.exe) | 60 МБ |
 | Windows на ARM | Happ 4.8.17 | [setup-Happ.arm64.exe](https://github.com/Happ-proxy/happ-desktop/releases/latest/download/setup-Happ.arm64.exe) | 88 МБ |
 | Mac, macOS 13 и новее | Happ 4.8.17 | [Happ.macOS.universal.dmg](https://github.com/Happ-proxy/happ-desktop/releases/latest/download/Happ.macOS.universal.dmg) | 149 МБ |

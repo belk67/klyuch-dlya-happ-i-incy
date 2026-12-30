@@ -81,7 +81,7 @@
 | Ubuntu, Debian, Mint | Happ 4.8.17 | [Happ.linux.x64.deb](https://github.com/Happ-proxy/happ-desktop/releases/latest/download/Happ.linux.x64.deb) | 82 МБ |
 | Fedora, Red Hat | Happ 4.8.17 | [Happ.linux.x64.rpm](https://github.com/Happ-proxy/happ-desktop/releases/latest/download/Happ.linux.x64.rpm) | 108 МБ |
 | Arch, Manjaro, CachyOS | Happ 4.8.17 | [Happ.linux.x64.pkg.tar.zst](https://github.com/Happ-proxy/happ-desktop/releases/latest/download/Happ.linux.x64.pkg.tar.zst) | 81 МБ |
-| Android 7 и новее | INCY 4.0.8 | [Incy.apk](https://github.com/INCY-DEV/incy-platforms/releases/latest/download/Incy.apk) | 62 МБ |
+| Android 7 и новее | INCY 4.0.9 | [Incy.apk](https://github.com/INCY-DEV/incy-platforms/releases/latest/download/Incy.apk) | 65 МБ |
 | Android 5 и новее | Happ 4.13.0 | [Happ.apk](https://github.com/Happ-proxy/happ-android/releases/latest/download/Happ.apk) | 66 МБ |
 
 Файлы Happ и INCY лежат на страницах разработчиков: [Happ-proxy](https://github.com/Happ-proxy) и [INCY-DEV](https://github.com/INCY-DEV). Установщик v2RayTun — на сервере его разработчика. Посмотрите на адрес в браузере: сразу после `github.com/` должно стоять `Happ-proxy` или `INCY-DEV`. Другое имя — чужая страница, файл там может быть старым или изменённым.
